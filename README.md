@@ -1,6 +1,6 @@
 # Stock Portfolio Tracker
 
-CodeAlpha Python Programming Internship Project.
+Python Programming Internship Project.
 
 ## Overview
 
